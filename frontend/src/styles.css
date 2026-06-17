@@ -1,0 +1,15 @@
+body{font-family:system-ui;margin:0;background:#f5f5f7;color:#111}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+nav{background:#111;color:#fff;padding:12px 20px;display:flex;gap:16px;align-items:center}
+nav a{color:#fff;text-decoration:none}
+input,select,button{padding:8px;margin:4px;border:1px solid #ccc;border-radius:6px;font-size:14px}
+button{background:#0066ff;color:#fff;border:none;cursor:pointer}
+button:hover{opacity:.9}
+table{width:100%;border-collapse:collapse;background:#fff;margin-top:12px}
+th,td{border-bottom:1px solid #eee;padding:10px;text-align:left}
+th{cursor:pointer;background:#fafafa}
+.card{background:#fff;padding:20px;border-radius:8px;margin:10px 0;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.err{color:#c00;font-size:13px}
+.stat{display:inline-block;padding:20px;margin:10px;background:#fff;border-radius:8px;min-width:160px;text-align:center}
+.stat b{font-size:28px;display:block}
+form{display:flex;flex-direction:column;max-width:400px}
